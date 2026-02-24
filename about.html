@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bloom Valley Nursery - About Us</title>
+</head>
+<body>
+
+<header>
+    <h1>Bloom Valley Nursery</h1>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="custom.html">Community</a>
+    </nav>
+</header>
+
+<main>
+    <h2>About Us</h2>
+    <p>We are a locally owned nursery serving the community with quality plants.</p>
+
+    <h3>Contact / Custom Order Form</h3>
+
+    <!-- Added ID so JavaScript can target the form -->
+    <form id="contactForm">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="orderType">Order Type:</label><br>
+        <select id="orderType" name="orderType" required>
+            <option value="Plant Purchase">Plant Purchase</option>
+            <option value="Custom Arrangement">Custom Arrangement</option>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="30" required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</main>
+
+<footer>
+    <p>
+        <button id="subscribeBtn" type="button">Subscribe</button> |
+        Social Links | Navigation Links
+    </p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

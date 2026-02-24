@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bloom Valley Nursery - Gallery</title>
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Bloom Valley Nursery Logo" width="150">
+    <h1>Bloom Valley Nursery</h1>
+
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="gallery.html">Gallery</a> |
+        <a href="about.html">About Us</a> |
+        <a href="custom.html">Community</a>
+    </nav>
+
+    <!-- UPDATED: Added ID so JS can open cart -->
+    <button id="viewCartBtn" type="button">View Shopping Cart</button>
+</header>
+
+<main>
+    <h2>Product Gallery</h2>
+
+    <table border="1">
+        <tr>
+            <td>
+                <img src="plant1.jpg" alt="Rose Plant" width="150"><br>
+                <p>Rose Plant - $15</p>
+                <!-- UPDATED: Added class for JS -->
+                <button class="add-to-cart" type="button">Add to Cart</button>
+            </td>
+
+            <td>
+                <img src="plant2.jpg" alt="Succulent" width="150"><br>
+                <p>Succulent - $10</p>
+                <!-- UPDATED: Added class for JS -->
+                <button class="add-to-cart" type="button">Add to Cart</button>
+            </td>
+
+            <td>
+                <img src="plant3.jpg" alt="Garden Tools Set" width="150"><br>
+                <p>Garden Tools Set - $25</p>
+                <!-- UPDATED: Added class for JS -->
+                <button class="add-to-cart" type="button">Add to Cart</button>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <!-- Cart Action Buttons -->
+    <button id="clearCartBtn" type="button">Clear Cart</button>
+    <button id="processOrderBtn" type="button">Process Order</button>
+
+</main>
+
+<footer>
+    <p>
+        <button id="subscribeBtn" type="button">Subscribe</button> |
+        Social Links | Navigation Links
+    </p>
+</footer>
+
+<!-- JavaScript File -->
+<script src="script.js"></script>
+
+</body>
+</html>
